@@ -1,5 +1,3 @@
-![github-header](https://cloud.githubusercontent.com/assets/11228182/20463744/25754186-af60-11e6-9a48-543347a52c7f.jpg)
-
 ##Index
 
 * [Installation](https://github.com/lubusIN/laravel-mojo#installation)
