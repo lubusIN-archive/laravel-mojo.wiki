@@ -1,4 +1,4 @@
-**Steps to execute before starting with the implemenation**
+**Prerequisites**
 
 * Curl needs to be installed & enabled for using this package , high chances are that you will already have the same but make sure to cross check
 
