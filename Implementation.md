@@ -1,11 +1,26 @@
-**Before starting off with implementaion , you should achieve all the following steps (you might have already) from the [installation guide](https://github.com/lubusIN/laravel-mojo/blob/master/README.md) in the readme file**
+**Steps to execute before starting with the implemenation**
+
+* Curl needs to be installed & enabled for using this package , high chances are that you will already have the same but make sure to cross check
+
+* Execute all the steps in the [installation guide](https://github.com/lubusIN/laravel-mojo/blob/master/README.md) included in the readme file
+
 * Publish & Fill in all the configuration details in the config file (laravelmojo.php) in your config directory
+
 * Publish & Run the migrations for this package
+
 * Make sure when you go in production env , change the Key, token & subdomain in the config file to instamojo's production values
+
 * This page explains the implementation , for how to access the details stored , head on to the next page [Retrieving the records](https://github.com/lubusIN/laravel-mojo/wiki/Retrieving-the-records)
+
 * Add the following at the top of every controller in which you want to use the package methods
 ```php
 use Lubus\Mojo\Mojo;
+```
+
+* If you want use the 2 models for the tables created with the shipped migrations make sure to use them at the top as follows 
+```php
+use Lubus\Mojo\Models\MojoPaymentDetails;
+use Lubus\Mojo\Models\MojoRefundDetails;
 ```
 
 ***
