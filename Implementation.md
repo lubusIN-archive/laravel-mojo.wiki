@@ -25,7 +25,7 @@ use Lubus\Mojo\Models\MojoRefundDetails;
 
 ***
 
-**Completed the steps above, so lets begin**
+###Completed the steps above, so lets begin
 
 * So our user has made it to the checkout page with his product , now he selects Instamojo & clicks the "Proceed to payment" button.
 * That should trigger a POST request to a route so you define the route , controller & its method for that route.
@@ -67,7 +67,7 @@ $details = Mojo::done();
 
 ***
 
-**Showing customer his all transaction details on a index page like "My Tansactions/Orders"**
+###Showing customer his all transaction details on a index page like "My Tansactions/Orders"
 
 * In the controller method that returns the view for that index page you can do
 ```php
@@ -90,7 +90,7 @@ $details = Mojo::allTransactionsFor($user);
 
 ***
 
-**Refunds**
+###Refunds
 
 * Continuing from the last point of the above section , when the form posts to a controller method with the "payment_id" against which it wants to process the refund , so in that method you can do
 ```php
