@@ -8,7 +8,7 @@
 
 * Publish & Run the migrations for this package
 
-* Make sure when you go in production env , change the Key, token & subdomain in the config file to instamojo's production values
+* Make sure when you launch your app in the production environment , change the Key, token & subdomain in the config file to instamojo's production values
 
 * This page explains the implementation , for how to access the details stored , head on to the next page [Retrieving the records](https://github.com/lubusIN/laravel-mojo/wiki/Retrieving-the-records)
 
