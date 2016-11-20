@@ -1,7 +1,8 @@
-**Before starting of with implementaion , you should achieve the following (you might have already)**
+**Before starting off with implementaion , you should achieve the following (you might have already)**
 * Publish & Fill in all the configuration details in the config file (laravelmojo.php) in your config directory
 * Publish & Run the migrations for this package
 * Make sure when you go in production env , change the Key, token & subdomain in the config file to instamojo's production values
+* This page explains the implementation , for how to access the details stored , head on to the next page
 * Add the following at the top of every controller in which you want to use the package methods
 ```php
 use Lubus\Mojo\Mojo;
@@ -56,4 +57,29 @@ $details = Mojo::done();
 $details = Mojo::allTransactionsFor($user);
 ```
 
-* This gives you a laravel collection 
+* This gives you a laravel collection so you can render it in your view file in a foreach loop (maybe! as you need)
+
+* In that 'details' collection you will get a key "payment_id" , we advise you to store that in a hidden field for each detail i.e each record of a order , because if a customer clicks on the REFUND button for a particular detail/Order , then the form posting will pass that 'payment_id' in the request object and that 'payment_id' is compulsory needed to process the REFUND
+
+* Also when the customer selects the reason for refund from the dropdown , make sure the dropdown options has the following values as it is specified by Instamojo : 
+
+     * RFD: Duplicate/delayed payment.
+     * TNR: Product/service no longer available.
+     * QFL: Customer not satisfied.
+     * QNR: Product lost/damaged.
+     * EWN: Digital download issue.
+     * TAN: Event was canceled/changed.
+     * PTH: Problem not described above.
+
+***
+
+**Refunds**
+
+* Continuing from the last point of the above section , when the form posts to a controller method with the "payment_id" against which it wants to process the refund , so in that method you can do
+```php
+$refund_details = Mojo::refund($payment_id,$type,$reason);
+```
+
+* Payment_id has been explained above , $type will be the value of the selected option while the $reason could be the description part of that value or for 'other' you could pass in the text from a textarea or text input
+
+* This will then process the event and will give you a laravel collection containing the details and will also create a database record in the mojo_refund_details table on its own
