@@ -1,4 +1,4 @@
-**Before starting off with implementaion , you should achieve the following (you might have already)**
+**Before starting off with implementaion , you should achieve all the following steps (you might have already) from the [installation guide](https://github.com/lubusIN/laravel-mojo/blob/master/README.md) in the readme file**
 * Publish & Fill in all the configuration details in the config file (laravelmojo.php) in your config directory
 * Publish & Run the migrations for this package
 * Make sure when you go in production env , change the Key, token & subdomain in the config file to instamojo's production values
