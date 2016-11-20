@@ -24,6 +24,6 @@
 
 * If you need some help regarding this package or have a suggestion , advice , or a feature request , feel free to [Create an issue](https://github.com/lubusIN/laravel-mojo/issues) with the appropriate labels.
 
-* You can keep an eye on the changes [here](https://github.com/lubusIN/laravel-mojo/blob/master/CHANGELOG.md) and see whats coming and other announcements on our [twitter](https://twitter.com/lubusIN)
+* You can keep an eye on the changes [here](https://github.com/lubusIN/laravel-mojo/blob/master/changelog.md) and see whats coming and other announcements on our [twitter](https://twitter.com/lubusIN)
 
 * Thank you for using this package :) Cheers!
