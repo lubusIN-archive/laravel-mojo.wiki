@@ -1,6 +1,4 @@
-**How to retrieve the records & details using the helpers**
-
-***
+##How to retrieve the records & details using the helpers
 
 *All these methods(or helpers as we like to call it) returns you a laravel collection excluding a few which have the comments specifying what they return*
 
