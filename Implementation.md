@@ -1,4 +1,4 @@
-** Before starting of with implementaion , you should achieve the following (you might have already) **
+**Before starting of with implementaion , you should achieve the following (you might have already)**
 1. Publish & Fill in all the configuration details in the config file (laravelmojo.php) in your config directory
 2. Publish & Run the migrations for this package
 3. Add the following at the top of every controller in which you want to use the package methods
@@ -8,7 +8,7 @@ use Lubus\Mojo\Mojo;
 
 ***
 
-** Completed the steps above, so lets begin **
+**Completed the steps above, so lets begin**
 
 * So our user has made it to the checkout page with his product , now he selects Instamojo & clicks the "Proceed to payment" button.
 * That should trigger a POST request to a route so you define the route , controller & its method for that route.
@@ -48,7 +48,7 @@ $details = Mojo::done();
 
 ***
 
-**Showing customer his all transaction details on a index page like "My Tansactions/Orders" **
+**Showing customer his all transaction details on a index page like "My Tansactions/Orders"**
 
 * In the controller method that returns the view for that index page you can do
 ```php
