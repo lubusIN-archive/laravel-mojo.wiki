@@ -2,7 +2,7 @@
 
 * Curl needs to be installed & enabled for using this package , high chances are that you will already have the same but make sure to cross check
 
-* Execute all the steps in the [installation guide](https://github.com/lubusIN/laravel-mojo/blob/master/README.md) included in the readme file
+* Execute all the steps in the [installation guide](https://github.com/lubusIN/laravel-mojo/blob/master/README.md#installation)
 
 * Publish & Fill in all the configuration details in the config file (laravelmojo.php) in your config directory
 
