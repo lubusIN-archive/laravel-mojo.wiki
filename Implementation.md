@@ -38,7 +38,8 @@ use Lubus\Mojo\Mojo;
 ```php
 $payment_page = Mojo::go($user,$amount,$purpose);
 ```
-These 3 parameters are compulsory at instamojo's end so you should pass them in the specified order
+
+* These 3 parameters are compulsory at instamojo's end so you should pass them in the specified order
 
       * user : The user object , you cant get this easily by Auth::user()
       * amount : The amount to be paid
