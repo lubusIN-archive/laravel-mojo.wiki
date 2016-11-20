@@ -2,7 +2,7 @@
 
 ***
 
-*All these methods(or helpers as we like to call it) returns you a laravel collection excluding a few which the comments specifying what they return*
+*All these methods(or helpers as we like to call it) returns you a laravel collection excluding a few which have the comments specifying what they return*
 
 * Get all the payment records
 ```php
