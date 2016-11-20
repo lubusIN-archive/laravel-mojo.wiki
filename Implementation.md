@@ -1,7 +1,8 @@
 **Before starting of with implementaion , you should achieve the following (you might have already)**
-1. Publish & Fill in all the configuration details in the config file (laravelmojo.php) in your config directory
-2. Publish & Run the migrations for this package
-3. Add the following at the top of every controller in which you want to use the package methods
+* Publish & Fill in all the configuration details in the config file (laravelmojo.php) in your config directory
+* Publish & Run the migrations for this package
+* Make sure when you go in production env , change the Key, token & subdomain in the config file to instamojo's production values
+* Add the following at the top of every controller in which you want to use the package methods
 ```php
 use Lubus\Mojo\Mojo;
 ```
