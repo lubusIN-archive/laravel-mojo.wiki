@@ -2,7 +2,7 @@
 * Publish & Fill in all the configuration details in the config file (laravelmojo.php) in your config directory
 * Publish & Run the migrations for this package
 * Make sure when you go in production env , change the Key, token & subdomain in the config file to instamojo's production values
-* This page explains the implementation , for how to access the details stored , head on to the next page
+* This page explains the implementation , for how to access the details stored , head on to the next page [Retrieving the records](https://github.com/lubusIN/laravel-mojo/wiki/Retrieving-the-records)
 * Add the following at the top of every controller in which you want to use the package methods
 ```php
 use Lubus\Mojo\Mojo;
@@ -83,3 +83,5 @@ $refund_details = Mojo::refund($payment_id,$type,$reason);
 * Payment_id has been explained above , $type will be the value of the selected option while the $reason could be the description part of that value or for 'other' you could pass in the text from a textarea or text input
 
 * This will then process the event and will give you a laravel collection containing the details and will also create a database record in the mojo_refund_details table on its own
+
+> Documentation for how to access or retrieve those records hover to the [next page](https://github.com/lubusIN/laravel-mojo/wiki/Retrieving-the-records)
