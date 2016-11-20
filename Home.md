@@ -14,7 +14,7 @@
 
 ##Why Laravel Mojo?
 
-* Since we use Laravel so extensively and our love for instamajo is well-known on our [twitter](twitter.com/lubusIN) specially , we cannot afford not having the mojo in the laravel world.
+* Since we use Laravel so extensively and our love for instamajo is well-known on our [twitter](https://twitter.com/lubusIN) specially , we cannot afford not having the mojo in the laravel world.
 
 * We started using the instamojo API's and the continuous usage made us code some helpers for every use. So we later decided to put the stuff adding a bit mojo to it and release it so the Mojo could spread along with the laravel magic.
 
@@ -24,6 +24,6 @@
 
 * If you need some help regarding this package or have a suggestion , advice , or a feature request , feel free to [Create an issue](https://github.com/lubusIN/laravel-mojo/issues) with the appropriate labels.
 
-* You can keep an eye on the changes [here](https://github.com/lubusIN/laravel-mojo/blob/master/CHANGELOG.md) and see whats coming and other announcements on our [twitter](twitter.com/lubusIN)
+* You can keep an eye on the changes [here](https://github.com/lubusIN/laravel-mojo/blob/master/CHANGELOG.md) and see whats coming and other announcements on our [twitter](https://twitter.com/lubusIN)
 
 * Thank you for using this package :) Cheers!
