@@ -48,3 +48,5 @@ $details = Mojo::allRefunds();
 ```php
 $details = Mojo::allRefundsFor($user);
 ```
+
+> Pablo Escobar isn't there in Narcos season 3 :(
