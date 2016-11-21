@@ -2,7 +2,13 @@
 
 * [Installation](https://github.com/lubusIN/laravel-mojo#installation)
 
-* [Implementation](https://github.com/lubusIN/laravel-mojo/wiki/Implementation)
+* [Prerequisites](https://github.com/lubusIN/laravel-mojo/wiki/1.-Prerequisites)
+
+* [Accepting & processing payments](https://github.com/lubusIN/laravel-mojo/wiki/2.-Accepting-&-processing-payments)
+
+* [Showing users all his Transactions or Orders](https://github.com/lubusIN/laravel-mojo/wiki/3.-Showing-users-all-his-Transactions-or-Orders)
+
+* [Refunds](https://github.com/lubusIN/laravel-mojo/wiki/4.-Refunds)
 
 * [Retrieving the records and details](https://github.com/lubusIN/laravel-mojo/wiki/Retrieving-the-records)
 
