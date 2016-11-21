@@ -17,6 +17,8 @@
 use Lubus\Mojo\Mojo;
 ```
 
+* Since users phone number is required , the package assumes you have added it in the users table and the same is available in the "$users" collection/object/instance whatever you term it for your understanding. Since its a single extra field other then the default in the laravel users migration , we are expecting you to add it in the same and not pass it as a different parameter. Thanks for bearing with us :)
+
 * If you want use the 2 models for the tables created with the shipped migrations make sure to use them at the top as follows 
 ```php
 use Lubus\Mojo\Models\MojoPaymentDetails;
@@ -40,7 +42,8 @@ $payment_page = Mojo::go($user,$amount,$purpose);
 ```
 
 * These 3 parameters are compulsory at instamojo's end so you should pass them in the specified order
-
+      
+      * NOTE : PHONE NUMBER SHOULD BE IN THE USERS OBJECT YOU ARE PASSING 
       * user : The user object , you cant get this easily by Auth::user()
       * amount : The amount to be paid
       * purpose : Purpose of payment , could be constants defined at your end like a string "purchase"
