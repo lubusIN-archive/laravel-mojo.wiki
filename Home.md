@@ -20,7 +20,7 @@
 
 ##Why Laravel Mojo?
 
-* Since we use Laravel so extensively and our love for instamajo is well-known on our [twitter](https://twitter.com/lubusIN) specially , we cannot afford not having the mojo in the laravel world.
+* Since we use Laravel so extensively and our love for instamojo is well-known on our [twitter](https://twitter.com/lubusIN) specially , we cannot afford not having the mojo in the laravel world.
 
 * We started using the instamojo API's and the continuous usage made us code some helpers for every use. So we later decided to put the stuff adding a bit mojo to it and release it so the Mojo could spread along with the laravel magic.
 
