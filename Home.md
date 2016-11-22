@@ -16,7 +16,7 @@
 
 * Instamojo is the India’s emerging C2C payments & e-commerce platform that makes the whole process of online transactions a breeze both for the users and the developers.
 
-* Other than all their mojo , the support & response from the people their are enough to make you take a ride!
+* Other than all their mojo , the support & response from the people there are enough to make you take a ride!
 
 ##Why Laravel Mojo?
 
