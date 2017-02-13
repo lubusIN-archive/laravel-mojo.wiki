@@ -8,11 +8,11 @@
 
 * [Webhook](https://github.com/lubusIN/laravel-mojo/wiki/3.-Webhook)
 
-* [Showing users all his Transactions or Orders](https://github.com/lubusIN/laravel-mojo/wiki/3.-Showing-users-all-his-Transactions-or-Orders)
+* [Showing users all his Transactions or Orders](https://github.com/lubusIN/laravel-mojo/wiki/4.-Showing-users-all-his-Transactions-or-Orders)
 
-* [Refunds](https://github.com/lubusIN/laravel-mojo/wiki/4.-Refunds)
+* [Refunds](https://github.com/lubusIN/laravel-mojo/wiki/5.-Refunds)
 
-* [Retrieving the records and details](https://github.com/lubusIN/laravel-mojo/wiki/Retrieving-the-records)
+* [Retrieving the records and details](https://github.com/lubusIN/laravel-mojo/wiki/6.-Retrieving-the-records)
 
 ##Why Instamojo?
 
