@@ -1,4 +1,4 @@
-##Index
+## Index
 
 * [Installation](https://github.com/lubusIN/laravel-mojo#installation)
 
@@ -14,19 +14,19 @@
 
 * [Retrieving the records and details](https://github.com/lubusIN/laravel-mojo/wiki/6.-Retrieving-the-records)
 
-##Why Instamojo?
+## Why Instamojo?
 
 * Instamojo is the India’s emerging C2C payments & e-commerce platform that makes the whole process of online transactions a breeze both for the users and the developers.
 
 * Other than all their mojo , the support & response from the people there are enough to make you take a ride!
 
-##Why Laravel Mojo?
+## Why Laravel Mojo?
 
 * Since we use Laravel so extensively and our love for instamojo is well-known on our [twitter](https://twitter.com/lubusIN) specially , we cannot afford not having the mojo in the laravel world.
 
 * We started using the instamojo API's and the continuous usage made us code some helpers for every use. So we later decided to put the stuff adding a bit mojo to it and release it so the Mojo could spread along with the laravel magic.
 
-##Contiributions & Updates
+## Contiributions & Updates
 
 * Thank you for considering contributing to the Laravel Mojo. You can read the contribution guide lines [here](https://github.com/lubusIN/laravel-mojo/blob/master/contributing.md)
 
